@@ -383,6 +383,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Companion Apps & Tools
 - [Onepilot](https://onepilotapp.com) — iOS app to SSH into remote servers and run Claude Code from your phone
+- [penny](https://github.com/sarthwa8/penny) — Next-message cost forecast learned from your local transcripts, usage per agent, AI blame (which session wrote each line), and handoffs between Claude Code and Codex. Install: `/plugin marketplace add sarthwa8/penny` then `/plugin install penny@penny`. MIT, no telemetry.
 
 ### Knowledge Management
 - [bedrock](./plugins/bedrock)
